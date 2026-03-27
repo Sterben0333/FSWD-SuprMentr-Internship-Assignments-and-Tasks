@@ -1,0 +1,99 @@
+
+/* Assignment 02/03/2026 */
+/* Assignment name : Interactive Form */
+/* Assignment Description : Build a form that validates user input and shows success/error messages */
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  padding-top: 3px;
+  padding-bottom: 6px;
+  border-radius: 15px;
+  width: 440px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.formgroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #4facfe;
+  outline: none;
+  box-shadow: 0 0 5px rgba(79,172,254,0.5);
+}
+
+input.error {
+  border-color: red;
+}
+
+input.success {
+  border-color: green;
+}
+
+.radiogroup {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.errormessage {
+  color: red;
+  font-size: 12px;
+  height: 14px;
+}
+
+.successmessage {
+  color: green;
+  text-align: center;
+  margin-top: -5px;
+  display: none;
+  font-weight: bolder;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: -6px;
+  margin-bottom: 30px;
+  border: none;
+  border-radius: 10px;
+  background: #4facfe;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #007bff;
+}

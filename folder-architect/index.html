@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Folder Architect - Modern UI </title>
+  <link rel = "stylesheet" href = "style.css" />
+</head>
+<body>
+
+  <div class = "page">
+    <h1> 📁 Folder Architect </h1>
+    <p class = "subtitle"> Modern File Explorer UI </p>
+
+    <div class = "controls">
+      <button id = "loadBtn" class = "btn btn-primary"> Load Folder Tree </button>
+      <button id = "resetBtn" class = "btn btn-secondary"> Reset </button>
+      <input id = "searchInput" type = "text" placeholder = "Search for the folders.." class = "search-input" />
+    </div>
+
+    <p id = "statusMessage"> Ready to load data </p>
+
+    <div id = "treeContainer" class = "tree-container"></div>
+  </div>
+
+  <script src = "script.js"></script>
+</body>
+</html>

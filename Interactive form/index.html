@@ -1,0 +1,74 @@
+
+<!-- Assignment 02/03/2026 -->
+<!-- Assignment name : Interactive Form -->
+<!-- Assignment Description : Build a form that validates user input and shows success/error messages. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Interactive Form </title>
+    <link rel = "stylesheet" href = "style.css">
+    
+</head>
+<body>
+  
+  
+  <div class = "container">
+  <h2> REGISTRATION FORM </h2>
+
+  <form id = "myForm">
+
+    <div class = "formgroup">
+      <label> Full Name </label>
+      <input type = "text" id = "name" placeholder = "Enter your name">
+      <small class = "errormessage" id = "nameError"></small>
+    </div>
+
+    <div class = "formgroup">
+      <label> Email </label>
+      <input type = "text" id = "email" placeholder = "Enter your email">
+      <small class ="errormessage" id = "emailError"></small>
+    </div>
+
+    <div class = "formgroup">
+      <label> Password </label>
+      <input type = "password" id = "password" placeholder = "Enter password">
+      <small class = "errormessage" id = "passwordError"></small>
+    </div>
+
+    <div class = "formgroup">
+      <label> Phone Number </label>
+      <input type = "text" id = "phone" placeholder = "10-digit number">
+      <small class = "errormessage" id = "phoneError"></small>
+    </div>
+
+    <div class = "formgroup">
+      <label> Age </label>
+      <input type = "number" id = "age" placeholder = "Enter your age">
+      <small class = "errormessage" id="ageError"></small>
+    </div>
+
+    <div class = "formgroup">
+      <label> Gender </label>
+      <div class = "radiogroup">
+        
+        <label><input type = "radio" name = "gender" value = "male"> Male </label>
+        <label><input type = "radio" name = "gender" value = "female"> Female </label>
+        
+      </div>
+      
+      <small class = "errormessage" id = "genderError"></small>
+    
+    </div>
+
+    <button type = "submit"> Register </button>
+    <div class = "successmessage" id = "successMsg"> Form submitted successfully! </div>
+
+  </form>
+  </div>
+  <script src = "script.js"></script>
+
+</body>
+</html>

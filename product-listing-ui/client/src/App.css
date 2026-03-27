@@ -1,0 +1,152 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background: #0f766e;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.badge {
+  background: orange;
+  padding: 4px 8px;
+  border-radius: 50%;
+}
+
+.shop-page {
+  padding: 30px;
+}
+
+.container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  font-size: 42px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.filter-panel {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.filter-panel input,
+.filter-panel select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.range-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.chip {
+  background: #d1fae5;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.rating {
+  color: orange;
+}
+
+.desc {
+  color: #555;
+}
+
+.price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.range-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 160px;
+}
+
+.range-box label {
+  font-size: 13px;
+  color: #475569;
+}
+
+.range-slider {
+  width: 160px;              
+  height: 4px;               
+  border-radius: 4px;
+  background: #d1d5db;
+  appearance: none;
+  outline: none;
+}
+
+.range-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;              
+  height: 12px;
+  border-radius: 50%;
+  background: #0f766e;
+  cursor: pointer;
+}
+
+.range-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #0f766e;
+  cursor: pointer;
+}
