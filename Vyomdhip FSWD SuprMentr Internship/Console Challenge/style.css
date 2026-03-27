@@ -1,0 +1,63 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #f4f6f8;
+    text-align: center;
+    background: linear-gradient(135deg, #3b70a693,#24a9b7dc);
+}
+
+h1 {
+    color: #100f0f;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+#studentList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.student-card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    width: 28%; /* 3 cards per row */
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.subjects {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.pass {
+    color: green;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-weight: bold;
+}
+
+.bar-container {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.bar {
+    height: 20px;
+    background-color: #007BFF;
+    text-align: right;
+    color: white;
+    padding-right: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+}
